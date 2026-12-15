@@ -1,0 +1,281 @@
+#separator:tab
+#html:true
+#notetype column:1
+#deck column:2
+#tags column:23
+Basic (and reversed card)-75aea	My German	Nachlass	spadek, upust, rabat	der	Nachlasse																	
+Basic (and reversed card)	My German	löschen	wymazywać, kasować, czyścić, gasić																			
+Basic (and reversed card)-75aea	My German	Zuschlag	dodatek, dopłata	der	Zuschläge																	leech
+Basic (and reversed card)-75aea	My German	Rückgabe	zwrot	die	Rückgaben																	
+Basic (and reversed card)	My German	speichern	zapisywać																			
+Basic (and reversed card)-75aea	My German	Zusatz	dodatek	der	Zusätze																	
+Basic (and reversed card)-75aea	My German	Bemerkung	uwaga, adnotacja, dopisek	die	Bemerkungen																	
+Basic (and reversed card)-75aea	My German	Abschluss	zakończenie	der	Abschlüsse																	
+Basic (and reversed card)-75aea	My German	Vorgang	proces	der	Vorgänge																	leech
+Basic (and reversed card)	My German	allgemeine	ogólny																			
+Basic (and reversed card)-75aea	My German	Geschäftsbedingung	 <br>warunki handlowe	die	Geschäftsbedingungen																	
+Basic (and reversed card)-75aea	My German	 Datenschutzerklärung	oświadczenie o ochronie danych	die	Datenschutzerklärungen																	
+Basic (and reversed card)	My German	sowie	jak również																			
+Basic (and reversed card)-75aea	My German	 Altersfreigabe	kategoria wiekowa	die	Altersfreigaben																	
+Basic (and reversed card)	My German	verbindlich	wiążący, obowiązujący																			
+Basic (and reversed card)-75aea	My German	Verwaltung	administracja	die	Verwaltungen																	
+Basic (and reversed card)-75aea	My German	Einleitungstext	wstęp, tekst wstępu	der	Einleitungstexte																	
+Basic (and reversed card)-75aea	My German	Bereich	zasięg, zakres, obręb, obszar	der	Bereiche																	
+Basic (and reversed card)	My German	erneut	nowo																			
+Basic (and reversed card)	My German	zuweisen	przydzielać																			
+Basic (and reversed card)-75aea	My German	Zeitschiene	oś czasu	die	Zeitschienen																	
+Basic (and reversed card)-75aea	My German	Schiene	szyna, listwa	die																		
+Basic (and reversed card)-75aea	My German	Folge	skutek, konsekwencja, kolejność	die	Folgen																	
+Basic (and reversed card)-75aea	My German	Umsatz	obrót, sprzedaż	der	Umsätze																	
+Basic (and reversed card)-75aea	My German	Anzahl	liczba	die																		
+Basic (and reversed card)-75aea	My German	Versand	wysyłka	der																		
+Basic (and reversed card)-75aea	My German	benötigen	potrzebować				benötigend, benötigt															
+Basic (and reversed card)	My German	verfügbar	dostępny																			
+Basic (and reversed card)	My German	erforderlich	wymagany, potrzebny																			
+Basic (and reversed card)	My German	wymagany, potrzebny	erforderlich																			leech
+Basic (and reversed card)-75aea	My German	Vorgänger	poprzednik	der	Vorgänger																	
+Basic (and reversed card)	My German	anfordern	poprosić o, złożyć wniosek o																			leech
+Basic (and reversed card)-75aea	My German	Verleih	wypożyczalnia	der	Verleihe																	
+Basic (and reversed card)-75aea	My German	Kinobranche	biznes kinowy	die	Kinobranchen																	
+Basic (and reversed card)-75aea	My German	Vorgabe	wytyczna, wymaganie	die	Vorgaben																	
+Basic (and reversed card)	My German	genügen	spełniać wymagania, wystarczać																			
+Basic (and reversed card)	My German	eindeutig&nbsp;	jednoznaczny, zrozumiały, nie pozostawiający wątpliwości																			
+Basic (and reversed card)	My German	vielfältig	wieloraki, różnorodny																			
+Basic (and reversed card)	My German	lebendig	pełen życia																			
+Basic (and reversed card)	My German	riesig&nbsp;	ogromny, odjazdowy, odlotowy																			
+Basic (and reversed card)	My German	sorgen	troszczyć się, dbać																			
+Basic (and reversed card)-75aea	My German	Umstand	okoliczność, warunek	der	Umstände																	
+Basic (and reversed card)	My German	entstanden	powstały																			
+Basic (and reversed card)	My German	zuletzt	ostatnio																			
+Basic (and reversed card)-75aea	My German	Bezeichnung	nazwa, określenie	die	Bezeichnungen																	
+Basic (and reversed card)-75aea	My German	Erweiterung	rozszerzenie	die	Erweiterungen																	
+Basic (and reversed card)-75aea	My German	Kennung	indentyfikator, cecha charakterystyczna	die	Kennungen																	
+Basic (and reversed card)-75aea	My German	Einschränkung	ograniczenie	die	Einschränkungen																	
+Basic (and reversed card)	My German	zufällig	przypadkowy																			
+Basic (and reversed card)-75aea	My German	Einrichtung	konfiguracja, wyposażenie, umeblowanie	die	Einrichtungen																	
+Basic (and reversed card)-75aea	My German	Betrag	suma, kwota, należność	der	Beträge																	
+Basic (and reversed card)	My German	sonstig	pozostały, inny																			
+Basic (and reversed card)	My German	vorab	uprzednio, najpierw, z góry&nbsp;																			
+Basic (and reversed card)-75aea	My German	Schwund	ubytek, strata	der	Schwundes																	
+Basic (and reversed card)-75aea	My German	Bestand	stan, zasób, byt, istnienie	der	Bestande																	
+Basic (and reversed card)-75aea	My German	Begegnung	spotkanie, mecz, zawody	die	Begegnungen																	
+Basic (and reversed card)-75aea	My German	Wert	wartość	der	Werte																	
+Basic (and reversed card)-75aea	My German	Ersatz	zamiennik, namiastka, surogat	der	Ersatzes																	
+Basic (and reversed card)	My German	speichern&nbsp;	zapisywać																			
+Basic (and reversed card)	My German	anwenden&nbsp;	stostować, używać																			
+Basic (and reversed card)-75aea	My German	Akkustand	stan baterii	der	Akkustände																	
+Basic (and reversed card)	My German	betragen	wynosić (np. różnica) 																			
+Basic (and reversed card)	My German	eingeben	podawać (np. lekarstwo), <br>wprowadzać (np. dane) 																			
+Basic (and reversed card)	My German	ersetzen	zastępować																			
+Basic (and reversed card)-75aea	My German	Stapel	stos, sterta	der	Stapel																	
+Basic (and reversed card)-75aea	My German	Sammlung	zbiór, kolekcja	die	Sammlungen																	
+Basic (and reversed card)	My German	übrig	pozostały, zbędny																			leech
+Basic (and reversed card)-75aea	My German	Freigabe	zwolnienie, uwolnienie	die	Freigaben																	
+Basic (and reversed card)-75aea	My German	ausführen	wykonywać, przeprowadzać, realizować				ausführend, ausgeführt															leech
+Basic (and reversed card)-75aea	My German	Speicherplatz	przestrzeń dyskowa, pojemność pamięci, miejsce na dysku	der	Speicherplätze																	
+Basic (and reversed card)-75aea	My German	verwenden	użyć, stosować, korzystać 				verwendend, verwandt															
+LoF forms	My German	zulassen	dopuszczać, pozwalać	"ließ	 zu, zugelassen"																		
+Basic (and reversed card)-75aea	My German	Gewohnheit	przyzwyczajenie, zwyczaj, nawyk	die	Gewohnheiten																	
+LoF forms	My German	überwachen	kontrolować, nadzorować	überwachend, überwacht																		
+Basic (and reversed card)	My German	laudend	bieżący																			
+Basic (and reversed card)-75aea	My German	Zwischenstand	aktualny stan	der	Zwischenstände																	
+Basic (and reversed card)	My German	unbefugt	nieupoważniony, nieuprawniony, bezprawny																			
+Basic (and reversed card)-75aea	My German	Schwierigkeitsgrad	stopień trudności 	der	Schwierigkeitsgrade																	leech
+Basic (and reversed card)-75aea	My German	Fehlversuche	nieudana próba	der	Fehlversuche																	
+Basic (and reversed card)	My German	unterstützen	wspierać																			
+Basic (and reversed card)-75aea	My German	Tischdecke	obrus	die	Tischdecken																	
+Basic (and reversed card)	My German	vorhaben	zamierzać																			leech
+Basic (and reversed card)	My German	auskommen	dogadywać się z kimś, radzić sobie z czymś 																			leech
+Basic (and reversed card)-75aea	My German	Kerl	facet	der	Kerle																	
+Basic (and reversed card)-75aea	My German	Möhre	marchew	die	Möhren																	
+Basic (and reversed card)	My German	gestehen	przyznawać się																			leech
+Basic (and reversed card)-75aea	My German	Kater	kac, kocur	der	Kater																	
+Basic (and reversed card)-75aea	My German	Regierung	rząd	die	Regierungen																	
+Basic (and reversed card)-75aea	My German	Beleg	dowód, dokument	der	Belege																	
+Basic (and reversed card)	My German	loben	chwalić																			
+Basic (and reversed card)-75aea	My German	bewerten	oceniać				bewertend, bewertet															
+Basic (and reversed card)-75aea	My German	gewähren	zapewnić, udzielić																			leech
+Basic (and reversed card)-75aea	My German	Wahrheit	prawda	die	Wahrheiten																	
+Basic (and reversed card)-75aea	My German	vorkommen	zdarzać się, wydawać się				kam vor, vorgekommen															leech
+Basic (and reversed card)-75aea	My German	ansehen	oglądać, patrzeć				sah an, angesehen															
+Basic (and reversed card)-75aea	My German	angehen	dotyczyć, obchodzić			 	ging an, angegangen															
+Basic (and reversed card)-75aea	My German	brennen	palić, płonąć				brannte, gebrannt															
+Basic (and reversed card)-75aea	My German	ähnlich	podobny																			
+Basic (and reversed card)-75aea	My German	taub	głuchy																			
+Basic (and reversed card)-75aea	My German	geläufig	biegły, płynny, znany																			leech
+Basic (and reversed card)-75aea	My German	Maßnahme	środek, działanie	die	Maßnahmen																	
+Basic (and reversed card)-75aea	My German	schnallen	zapinać, czaić				schnallend, geschnallt															
+Basic (and reversed card)-75aea	My German	Beunruhigung	zaniepokojenie	die	Beunruhigungen																	
+Basic (and reversed card)-75aea	My German	mehrmals	kilkakrotnie, nieraz																			
+Basic (and reversed card)-75aea	My German	zögern	wahać się				zögernd, gezögert															
+Basic (and reversed card)-75aea	My German	umkehren	zawracać				umkehrend, umgekehrt															
+Basic (and reversed card)-75aea	My German	Treppenhaus	klatka schodowa	das	Treppenhäuser																	
+Basic (and reversed card)-75aea	My German	zuständig	odpowiedzialny																			
+Basic (and reversed card)-75aea	My German	anheben	podnosić, unosić				hob an, angehoben															
+Basic (and reversed card)-75aea	My German	gleichzeitig	jednocześnie																			
+Basic (and reversed card)-75aea	My German	indem	przez to, że; poprzez																			leech
+Basic (and reversed card)-75aea	My German	entfernt	oddalony																			
+Basic (and reversed card)-75aea	My German	ausgerechnet	akurat, że też akurat																			
+Basic (and reversed card)-75aea	My German	runter	w dół, na dół 																			
+Basic (and reversed card)-75aea	My German	vor sich gehen	dziać się, odbywać się																			
+Basic (and reversed card)-75aea	My German	vorhin	przed chwilą																			
+Basic (and reversed card)-75aea	My German	rüber	na drugą stronę, przez, tam, do kogoś			potoczny skrót od herüber lub hinüber																
+Basic (and reversed card)-75aea	My German	Übergang	przejście	der	Übergange																	
+Basic (and reversed card)-75aea	My German	waten	brodzić				watete, ist gewatet															
+Basic (and reversed card)-75aea	My German	Schlaumeier	mądrala	der	Schlaumeier																	
+Basic (and reversed card)-75aea	My German	Schlange	kolejka	die	Schlangen																	
+Basic (and reversed card)-75aea	My German	fehlschlagen	nie powieść się, spełzać na niczym, nie udać się				fehlschlagend,&nbsp;fehlgeschlagen															
+Basic (and reversed card)-75aea	My German	anfangs	na początku, początkowo																			
+Basic (and reversed card)-75aea	My German	angenehm	przyjemnie, przyjemny																			
+Basic (and reversed card)-75aea	My German	anscheinend	najwyraźniej																			
+Basic (and reversed card)-75aea	My German	Beruhigungsmittel	środek uspokajający	das	Beruhigungsmittel																	
+Basic (and reversed card)-75aea	My German	Rat	rada	der	Räte																	
+Basic (and reversed card)-75aea	My German	einen Vogel haben	mieć nie po kolei w głowie																			
+Basic (and reversed card)-75aea	My German	überholen	wyprzedzać				überholt, überholte															
+Basic (and reversed card)-75aea	My German	beieinander	razem, obok siebie																			
+Basic (and reversed card)-75aea	My German	aus einer Mücke einen Elefanten machen	robić z igły widły																			
+Basic (and reversed card)-75aea	My German	nötig	potrzebny, konieczny																			
+Basic (and reversed card)-75aea	My German	halten für	uważać za																			
+Basic (and reversed card)-75aea	My German	ins Fettnäpfchen treten	strzelić gafę																			
+Basic (and reversed card)-75aea	My German	übrigens	swoją drogą																			
+Basic (and reversed card)-75aea	My German	verschrecken	wystraszyć 				verschreckt, verschreckte															
+Basic (and reversed card)-75aea	My German	gießen	lać				goss, gegossen															
+Basic (and reversed card)-75aea	My German	jämmerlich	żałosny, kiepski, nikczemny																			
+Basic (and reversed card)-75aea	My German	zusagen	potwierdzać, podobać się																			
+Basic (and reversed card)-75aea	My German	verzweifeln	rozpaczać				verzweifelte, verzweifelt															
+Basic (and reversed card)-75aea	My German	ganz zu schweigen von... 	nie mówiąc juz o... 				+ Dativ															
+Basic (and reversed card)-75aea	My German	fürchten	bać się kogoś/czegoś				fürchtete, hat gefürchtet															
+Basic (and reversed card)-75aea	My German	einerseits	z jednej strony																			
+Basic (and reversed card)-75aea	My German	andererseits	z drugiej strony																			
+Basic (and reversed card)-75aea	My German	aufbrausendes	porywczy, wybuchowy																			
+Basic (and reversed card)-75aea	My German	jedoch	jednak																			
+Basic (and reversed card)-75aea	My German	Klischee	klisza, stereotyp	das	Klischees																	
+Basic (and reversed card)-75aea	My German	Küste	wybrzeże	die	Küsten																	
+Basic (and reversed card)-75aea	My German	wegkommen	wydostać się, zginąć, zaginąć, wypaść jakoś, zostać potraktowanym				kam weg, ist weggekommen															
+Basic (and reversed card)-75aea	My German	unzählig	niezliczony																			
+Basic (and reversed card)-75aea	My German	sogenannt	tak zwany																			
+Basic (and reversed card)-75aea	My German	Schwerfälligkeit	ociężałość, powolność, niezgrabność	die	Schwerfälligkeiten																	
+Basic (and reversed card)-75aea	My German	Sparsamkeit	<br>oszczędność	die	Sparsamkeit																	
+Basic (and reversed card)-75aea	My German	sprichwörtlich	przysłowiowy																			
+Basic (and reversed card)-75aea	My German	Schuld	wina	die	Schulden																	
+Basic (and reversed card)-75aea	My German	Spinne	pająk	die	Spinnen																	
+Basic (and reversed card)-75aea	My German	abergläubisch	przesądny, zabobonny																			
+Basic (and reversed card)-75aea	My German	einen Punkt machen	przestać, skończyć z czymś, dać spokój																			
+Basic (and reversed card)-75aea	My German	Glückskäfer	biedronka	der	Glückskäfer																	
+Basic (and reversed card)-75aea	My German	eben	akurat, właśnie																			
+Basic (and reversed card)-75aea	My German	Torwart	bramkarz	der	Torwarte																	
+Basic (and reversed card)-75aea	My German	damit	żeby, aby																			
+Basic (and reversed card)-75aea	My German	schreien	krzyczeć, wrzeszczeć				strief, geschrien															
+Basic (and reversed card)-75aea	My German	zusammenfassen	streszczać, podsumować 				fasste, zusammengefast															
+Basic (and reversed card)-75aea	My German	Freischaltung	aktywacja	die	Freischaltungen																	
+Basic (and reversed card)-75aea	My German	gewöhnlich	zwykle																			
+Basic (and reversed card)-75aea	My German	aufschreiben	zapisać				schrieb auf, aufgeschrieben															
+Basic (and reversed card)-75aea	My German	ein langes Gesicht machen	robić smutną minę																			
+Basic (and reversed card)-75aea	My German	Miesepeter	zrzęda, maruda	der	Miesepeter																	
+Basic (and reversed card)-75aea	My German	abweichen	różnić się				"wich ab, bin	abgewichen"															
+Basic (and reversed card)-75aea	My German	stutzen	zawahać się 				stutzte, hat gestutzt															
+Basic (and reversed card)-75aea	My German	herantreten	podejść				tritt heran, trat heran															
+Basic (and reversed card)-75aea	My German	ungläubig	z niedowierzaniem 																			
+Basic (and reversed card)-75aea	My German	murmelten	mamrotać				murmelte, hat gemurmelt															
+Basic (and reversed card)-75aea	My German	begeistern	zachwycać				begeisterte, hat begeistert															
+Basic (and reversed card)-75aea	My German	daran	przy tym, na tym																			leech
+Basic (and reversed card)-75aea	My German	Zeichen	znak, symbol	das	Zeichen																	
+Basic (and reversed card)-75aea	My German	vertrauen	ufać				vertraute,&nbsp;vertraut															
+Basic (and reversed card)-75aea	My German	Geizhals	skąpiec 	der	Geizhälse																	
+Basic (and reversed card)-75aea	My German	beschließen	postanowić				beschließt, hat beschlossen															
+Basic (and reversed card)-75aea	My German	Grab	grób	das	Gräber																	
+Basic (and reversed card)-75aea	My German	werfen	wrzucić, rzucić 				warf, hat geworfen															
+Basic (and reversed card)-75aea	My German	erben	dziedziczyć 				erbte, hat geerbt															
+Basic (and reversed card)-75aea	My German	steigen	schodzić, wchodzić 				stieg, ist gestiegen															
+Basic (and reversed card)-75aea	My German	Grube	dół, jama, wykop	die	Gruben																	
+Basic (and reversed card)-75aea	My German	einsammeln	zbierać 				sammelte ein, hat eingesammelt															
+Basic (and reversed card)-75aea	My German	erscheinen	pojawić się, ukazać się, zostać wydanym				erschien, ist erschienen															
+Basic (and reversed card)-75aea	My German	Strafzettel	mandat	der	Strafzettel																	
+Basic (and reversed card)-75aea	My German	seufzen	wzdychać				seufzte, hat geseufzt															
+Basic (and reversed card)-75aea	My German	widerwillig	niechętnie																			
+Basic (and reversed card)-75aea	My German	stottern	jąkać się				stotterte, hat gestottert															
+Basic (and reversed card)-75aea	My German	Erbse	groch, groszek	dir	Erbsen																	
+Basic (and reversed card)-75aea	My German	sich erholen	odpocząć, dojść do siebie				erholte, hat sich erholt															
+Basic (and reversed card)-75aea	My German	sich totlachen	umrzeć ze śmiechu				lachte, hat sich totgelacht															
+Basic (and reversed card)-75aea	My German	erfinden	wymyślić				erfand, hat erfunden															
+Basic (and reversed card)-75aea	My German	Schlag	uderzenie, cios, typ człowieka 	der	Schläge																	
+Basic (and reversed card)-75aea	My German	täuschen	mylić się, łudzić się 				täuschte, hat getäuscht															
+Basic (and reversed card)-75aea	My German	Gunst	przychylność, łaska 	die	Gunste																	
+Basic (and reversed card)-75aea	My German	sich auf die faule Haut legen	leżeć do góry brzuchem																			
+Basic (and reversed card)-75aea	My German	besorgen	załatwić, zrobić				besorgte, hat besorgt															
+Basic (and reversed card)-75aea	My German	überallhin	na wszystkie strony 																			
+Basic (and reversed card)-75aea	My German	Schoß	kolano, podołek	der	Schöße																	
+Basic (and reversed card)-75aea	My German	loslassen	puszczać, wypuszczać z rąk				ließ los, hat losgelassen															
+Basic (and reversed card)-75aea	My German	reichhaltig	dobrze zaopatrzony																			
+Basic (and reversed card)-75aea	My German	davon	z tego, o tym, stąd 																			
+Basic (and reversed card)-75aea	My German	klingen	brzmieć				klang, geklungen															
+Basic (and reversed card)-75aea	My German	Felsen	skała	der	Felsen																	
+Basic (and reversed card)-75aea	My German	kämmen	czesać				kämmte, gekämmt															
+Basic (and reversed card)-75aea	My German	untergehen	zatonąć																			
+Basic (and reversed card)-75aea	My German	Gedicht	wiersz	das	Gedichte																	
+Basic (and reversed card)-75aea	My German	offensichtlich	oczywisty, widoczny 																			
+Basic (and reversed card)-75aea	My German	Schatz	skarb	der	Schätze																	
+Basic (and reversed card)-75aea	My German	beeindrucken	wywierać wrażenie 				beeindruckte, beeindruckt															
+Basic (and reversed card)-75aea	My German	anzünden	podpalać				zündete an, angezündet															
+Basic (and reversed card)-75aea	My German	hundeelend	podle, fatalnie																			
+Basic (and reversed card)-75aea	My German	Rückerstattung	refundacja, zwrot	die	Rückerstattungen																	
+Basic (and reversed card)-75aea	My German	bearbeiten&nbsp;	opracować, przerabiać																			
+Basic (and reversed card)-75aea	My German	veranlassen&nbsp;	namawiać, zlecać																			
+Basic (and reversed card)-75aea	My German	Zündschnur	lont	die	Zündschnure																	
+Basic (and reversed card)-75aea	My German	austreten	wyciekać, wystąpić z, zgasić																			leech
+Basic (and reversed card)-75aea	My German	Zweck	cel, przeznaczenie, sens	der	Zwecke																	
+Basic (and reversed card)-75aea	My German	entweder ... oder ...	albo... albo																			
+Basic (and reversed card)-75aea	My German	ohrfeigen	policzkować																			
+Basic (and reversed card)-75aea	My German	Krach	awantura, kłótnia, krach, hałas 	der	Kräche																	
+Basic (and reversed card)-75aea	My German	schlagen	uderzać, bić				schlug, geschlagen															
+Basic (and reversed card)-75aea	My German	stöhnen	jęczeć				stöhnte, gestöhnt															
+Basic (and reversed card)-75aea	My German	satt	syty, najedzony																			
+Basic (and reversed card)-75aea	My German	eineinhalb	półtora																			
+Basic (and reversed card)-75aea	My German	Zukunft	przyszłość 	die	Zukünfte																	
+Basic (and reversed card)-75aea	My German	versprechen	obiecywać, przyrzekać																			
+Basic (and reversed card)-75aea	My German	Aufenthalt	pobyt, postój 	der	Aufenthalte																	
+Basic (and reversed card)-75aea	My German	Schaffner	konduktor	der	Schaffner																	
+Basic (and reversed card)-75aea	My German	unverbesserlich	niepoprawny																			
+Basic (and reversed card)-75aea	My German	Gerede	gadanie	das																		
+Basic (and reversed card)-75aea	My German	mal nicht den Teufel an die Wand<br>	nie wywołuj wilka z lasu																			
+Basic (and reversed card)-75aea	My German	wegjagen	przepędzić																			
+Basic (and reversed card)-75aea	My German	aufgeben	poddawać się																			
+Basic (and reversed card)-75aea	My German	kämpfen	walczyć				kämpfend, gekämpft															
+Basic (and reversed card)-75aea	My German	unbestreitbar	niezaprzeczalny, bezsporny																			
+Basic (and reversed card)-75aea	My German	beinahe	prawie, niemal																			
+Basic (and reversed card)-75aea	My German	bescheiden	skromny																			
+Basic (and reversed card)-75aea	My German	Anwesenheit	obecność	die																		
+Basic (and reversed card)-75aea	My German	verbreiten	rozpowszechniać, rozprzestrzeniać																			
+Basic (and reversed card)-75aea	My German	anstellen	zatrudniać, przystawić, broić, uruchamiać																			
+Basic (and reversed card)-75aea	My German	ermitteln	ustalić				ermittelte – hat ermittelt															
+Basic (and reversed card)-75aea	My German	entsetzlich	strasznie, okropnie																			
+Basic (and reversed card)-75aea	My German	sichtlich	wyraźnie, widocznie																			
+Basic (and reversed card)-75aea	My German	nachgeben	ulegać, ustępować 																			
+Basic (and reversed card)-75aea	My German	verwöhnen	rozpieszczać				verwöhnte – hat verwöhnt															
+Basic (and reversed card)-75aea	My German	vermuten	przypuszczać, podejrzewać																			
+Basic (and reversed card)-75aea	My German	sich etwas einfallen lassen	wymyślić coś, wpaść na pomysł 																			
+Basic (and reversed card)-75aea	My German	Hervorhebung	wyróżnienie	die	Hervorhebungen																	
+Basic (and reversed card)-75aea	My German	Ansicht	wygląd, pogląd, zdanie, opinia	die	Ansichten																	
+Basic (and reversed card)-75aea	My German	sperren	zablokować, zatorować																			
+Basic (and reversed card)-75aea	My German	Schuldige	winny	der	Schuldigen																	
+Basic (and reversed card)-75aea	My German	zwar ... aber	<div>co prawda … ale</div>																			
+Basic (and reversed card)-75aea	My German	<div>Ich komme zwar aus Spanien, aber Deutschland ist mein Zuhause.</div>	Co prawda jestem z Hiszpanii, ale to Niemcy są moim domem.																			
+Basic (and reversed card)-75aea	My German	sowieso	w każdym razie, tak czy inaczej																			
+Basic (and reversed card)-75aea	My German	wieso, warum, weshalb	dlaczego? (wszystkie możliwości)																			
+Basic (and reversed card)-75aea	My German	Woher ...? (bez rodzajnika)	aus																			
+Basic	My German	Woher...? (kraj z rodzajnikiem)	<span>aus + dative article | Ich komme aus der Schweiz</span>																			
+Basic	My German	Wo ...? (kraj bez rodzajnika)	in																			
+Basic	My German	Wo...? (kraj z rodzajnikiem)	<span>in + dative article | Ich wohne in der Schweiz</span>																			
+Basic	My German	<div>Wohin …? (kraj bez rodzajnika)</div>	nach																			
+Basic	My German	Wohin...? (kraj z rodzajnikiem)	<span>in + accusative article | Ich reise in die Schweiz</span>																			
+Basic (and reversed card)-75aea	My German	Stimme	głos	die	Stimmen																	
+Basic (and reversed card)-75aea	My German	klingelten	dzwonić				klingelte – hat geklingelt															
+Basic (and reversed card)-75aea	My German	klopften	pukać				klopfte – hat geklopft															
+Basic (and reversed card)-75aea	My German	ohne aufzuhören	nie przestając, bez przerwy																			
+Basic (and reversed card)-75aea	My German	zittrig	z drżeniem, drżąco																			
+Basic (and reversed card)-75aea	My German	drohen	grozić				drohte – hat gedroht															
+Basic (and reversed card)-75aea	My German	aufbrechen	wywarzyć, włamać się 				brach auf – hat aufgebrochen															
+Basic (and reversed card)-75aea	My German	schließlich	w końcu, ostatecznie																			
+Basic (and reversed card)-75aea	My German	verbringen	<div>spędzać (np. czas)</div>																			
+Basic (and reversed card)-75aea	My German	genießen&nbsp;	rozkoszować się, delektować się, cieszyć się				"<span class=""foreignTermText"">genoss<i>,&nbsp;</i></span><span class=""foreignTermText"">genossen</span>&nbsp;<span class=""foreignTermHeader""><i></i></span><span class=""foreignTermHeader""></span>"															
+Basic (and reversed card)-75aea	My German	rodeln&nbsp;	jeździć na sankach																			
