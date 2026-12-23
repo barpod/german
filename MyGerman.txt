@@ -164,7 +164,7 @@ Basic (and reversed card)-75aea	My German	einen Punkt machen	przestać, skończy
 Basic (and reversed card)-75aea	My German	Glückskäfer	biedronka	der	Glückskäfer																	
 Basic (and reversed card)-75aea	My German	eben	akurat, właśnie																			
 Basic (and reversed card)-75aea	My German	Torwart	bramkarz	der	Torwarte																	
-Basic (and reversed card)-75aea	My German	damit	żeby, aby																			
+Basic (and reversed card)-75aea	My German	damit	żeby, aby																			leech
 Basic (and reversed card)-75aea	My German	schreien	krzyczeć, wrzeszczeć				strief, geschrien															
 Basic (and reversed card)-75aea	My German	zusammenfassen	streszczać, podsumować 				fasste, zusammengefast															
 Basic (and reversed card)-75aea	My German	Freischaltung	aktywacja	die	Freischaltungen																	
@@ -311,3 +311,11 @@ Basic (and reversed card)-75aea	My German	Verletzte	ranny, poszkodowany	der	Verl
 Basic (and reversed card)-75aea	My German	schieben	pchać, przesuwać			schob, geschoben (nieregularny); die Schuld auf jdn schieben = zrzucić winę na kogoś	geschoben, hat geschoben	Dann haben sie ihn in den Krankenwagen geschoben.	Wir mussten das Auto bis zur Tankstelle schieben.	Er schiebt die Schuld immer auf andere.												claude-import
 Basic (and reversed card)-75aea	My German	regeln	regulować, kierować (ruchem); załatwiać			den Verkehr regeln; das lässt sich regeln = da się to załatwić	geregelt, hat geregelt	Die Polizei hat die Straße gesperrt und den Verkehr geregelt.	Das Gesetz regelt die Rechte der Mieter.	Keine Sorge, ich regle das für dich.												claude-import
 Basic (and reversed card)-75aea	My German	sich auflösen	rozładowywać się (korek), rozpuszczać się, rozwiązywać się			zwrotny i rozdzielny: löst sich auf; sich in + Dat auflösen	aufgelöst, hat sich aufgelöst	Der Stau hat sich nach einer Stunde aufgelöst.	Die Tablette löst sich im Wasser auf.	Die Band hat sich letztes Jahr aufgelöst.												claude-import
+Basic (and reversed card)-75aea	My German	zusammenbrechen	załamać się, zawalić się, runąć, zasłabnąć				brach zusammen, ist zusammengebrochen															
+Basic (and reversed card)-75aea	My German	ohnmächtig	nieprzytomny, omdlały																			
+Basic (and reversed card)-75aea	My German	kaum	ledwo, prawie wcale, z trudem, zaledwie																			
+Basic (and reversed card)-75aea	My German	Herzinfarkt	zawał serca	der	Herzinfarkte																	
+Basic (and reversed card)-75aea	My German	vervollständigen	uzupełniać, uzupełnić, dokończyć, skompletować				vervollständigte, hat vervollständigt															
+Basic (and reversed card)-75aea	My German	Fußgängerüberweg	przejście dla pieszych	der	Fußgängerüberwege																	
+Basic (and reversed card)-75aea	My German	anfahren	potrącić; ruszyć				fuhr an, hat&nbsp;angefahren															
+Basic (and reversed card)-75aea	My German	Reihenfolge	kolejność	die	Reihenfolgen																	
